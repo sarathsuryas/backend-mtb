@@ -1,4 +1,6 @@
 // Barrel for all Drizzle table definitions.
-// Add one file per aggregate and re-export it here, e.g.:
-// export * from './movies.js';
-export {};
+export * from './customers.js';
+export * from './refresh-tokens.js';
+export * from './roles.js';
+export * from './staff.js';
+export * from './staff-invitations.js';
