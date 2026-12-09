@@ -8,7 +8,7 @@ async function bootstrap() {
     instrument: ObserveInstrument,
   });
 
-  app.setGlobalPrefix('api/v1');
+  app.setGlobalPrefix('api');
   app.useGlobalPipes(
     new ValidationPipe({
       whitelist: true,
@@ -21,6 +21,7 @@ async function bootstrap() {
     .setTitle('Movie Ticket Booking API')
     .setDescription('REST API for browsing movies, shows, and bookings.')
     .setVersion('1.0')
+    .addBearerAuth()
     .build();
   const document = SwaggerModule.createDocument(app, swaggerConfig);
   SwaggerModule.setup('docs', app, document);
