@@ -7,7 +7,7 @@ async function bootstrap() {
   const app = await NestFactory.create(AppModule, {
     instrument: ObserveInstrument,
   });
- 
+ // console.log()
   app.setGlobalPrefix('api');
   app.useGlobalPipes(
     new ValidationPipe({
